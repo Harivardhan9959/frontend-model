@@ -1,0 +1,285 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+}
+
+.marquee-bar {
+    overflow: hidden;
+    height: 8vh;
+    background: linear-gradient(to right, rgb(88, 55, 27), rgb(121, 74, 36), rgb(88, 47, 31));
+}
+
+.marquee-bar p {
+    margin-top: 15px;
+    font-family: Helvetica, sans-serif;
+    color: white;
+    font-size: 13px;
+    font-weight: 100;
+    animation: marquee 18s linear infinite;
+}
+
+@keyframes marquee {
+    from {
+        transform: translateX(100%);
+    }
+
+    to {
+        transform: translateX(-40%);
+    }
+}
+
+.header-home {
+    height: 100vh;
+    /* display: flex; */
+    /* border: 0px solid orange; */
+    /* margin-right: 20px; */
+    overflow: hidden;
+}
+
+.header-home .header {
+    display: flex;
+    /* position: relative; */
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: orange;
+    height: 20%;
+    width: 100%;
+    border: 1px solid orange;
+    /* box-sizing: border-box; */
+}
+
+.header-home a {
+    text-decoration: none;
+    color: white;
+    /* margin: 60px; */
+    display: flex;
+}
+
+.header-home .img1 {
+    /* overflow: visible; */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* margin-right: 40px; */
+    filter: brightness(1);
+    /* object-position: center; */
+    /* display: block; */
+    /* transform: rotate(90deg); */
+}
+
+.header-home .img2 {
+    height: 20vh;
+    position: absolute;
+    top: 120px;
+    left: 40%;
+}
+
+.header1 {
+    /* border: 2px solid navy; */
+    /* height: 30px0; */
+    width: 400px;
+    display: flex;
+    margin-right: 100px;
+    justify-content: space-evenly;
+    font-family: Helvetica, sans-serif;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.header2 {
+    width: 400px;
+    display: flex;
+    justify-content: space-evenly;
+    margin-left: 190px;
+    font-family: Helvetica, sans-serif;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+.container{
+    /* padding: 10px; */
+    padding-top: 100px;
+    /* margin-left: 60px; */
+    height: 700vh;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(8,1fr);
+    /* gap: 5px; */
+    background: linear-gradient( rgb(250, 240, 226),rgba(255, 105, 205, 0.329),rgba(179, 116, 0, 0.548));
+    overflow: hidden;
+}
+.container div{
+    background-color: white;
+    margin-left: 4vw;
+    margin-bottom: 20px;
+    height: 75vh;
+    width: 25vw;
+    border: 0px solid rgb(221, 220, 220);
+    border-radius: 2%;
+    transition: transform 0.6s ease;
+    /* margin-right: 40px; */
+}
+.container .card1{
+    height: 79vh;
+    margin-bottom: 40px;
+}
+
+/* .container .card { 
+    margin: 15px;
+    display: block;
+    position: relative;
+    /* height: 80vh; */
+    /* min-width: 50vh; */
+    /* border: 2px solid black; */
+/* } */
+.card img{
+    height: 50vh;
+    width: 100%;
+    object-fit: cover;
+    border-top-left-radius: 2%;
+    border-top-right-radius: 2%;
+    /* padding-top: 10px; */
+}
+.card h2{
+    margin-top: 5px;
+    margin-left: 20px;
+    opacity: 0.5;
+    font-size: 18px;
+}
+.card p{
+    margin-left: 15px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+    font-weight: bold;
+    font-size: 17px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    /* font-family: 'treda Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; */
+}
+.card b{
+    margin-left: 20px;
+    margin-right: 10px;
+    font-weight: 500;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.card strike{
+    opacity: 0.4;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.card h3{
+    height: 50px;
+    width: 300px;
+    /* align-items: center; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    font-family: sans-serif;
+    font-weight: 400;
+    margin-top: 13px;
+    margin-left: 20px;
+    padding-top: 13px;
+    text-align: center;
+    color: white;
+    background-color: rgb(97, 93, 93);
+    cursor: pointer;
+    border-radius: 2px;
+}
+.card h3:hover{
+    background-color: rgb(247, 166, 61);
+}
+.container div:hover{
+    transform: scale(1.02);
+    box-shadow: 0px 0px 20px 3px rgb(107, 107, 107)   ;
+}
+
+.footer-about {
+    display: flex;
+    position: relative;
+    overflow: hidden;
+    height: 100vh;
+    width: 100%;
+    /* border: 2px solid yellow; */
+}
+.footer-about video{
+    /* position: fixed; */
+    z-index: -1;
+    /* opacity: ; */
+    filter: brightness(0.7);
+    filter: blur(4px);
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+    animation: zoomvideo 8s ease-in-out infinite alternate;
+}
+@keyframes zoomvideo {
+    from{
+        transform: scale(1);
+    }    
+    to{
+        transform: scale(1.3);
+    }
+}
+.footer-about .info{
+    z-index: 1;
+    position: absolute;
+    top: 120px;
+    color: white;
+    line-height: 50px;
+}
+.footer-about h1{
+    margin-bottom: 30px;
+    font-size: 25px;
+    color: orange;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.footer-about p{
+    font-family: 17px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.footer-about .info1{
+    left: 150px;
+    /* top: 150px; */
+    display: inline;   
+    color: rgb(253, 196, 90)
+}
+.footer-about .info2{
+    left: 600px;
+    color: rgb(253, 196, 90)
+}
+.footer-about .info3{
+    left: 1000px;
+    color: rgb(253, 196, 90)
+}
+.footer-about p{
+    cursor: pointer;
+}
+.footer-about .info4{
+    position: absolute;
+    z-index: 1;
+}
+.footer-about .info4{
+    color: white;
+    position: absolute;
+    top: 630px;
+    /* display: inline-block; */
+    overflow: hidden;
+    object-fit: contain;
+    white-space: nowrap;
+    /* filter: brightness(20); */
+    animation: scroll 15s linear infinite alternate;
+    left: 150px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+@keyframes scroll {
+    from{
+        /* transform: translateX(50vw); */
+        left: 0;
+    }
+    to{
+        left: 52%;
+        /* transform: translateX(-50%); */
+    }
+    
+}
